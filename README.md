@@ -48,12 +48,12 @@ Total: **119,853** lines of code across **307** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 2 | 5 | 4 | 5 | 241 |
-| last60d | 2026-10-06 | 0 | 13 | 8 | 8 | 6 | 761 |
-| 90d | 2026-09-06 | 0 | 16 | 8 | 12 | 7 | 1004 |
-| last180d | 2026-06-08 | 0 | 21 | 8 | 47 | 17 | 1547 |
-| 360d | 2025-12-10 | 3 | 58 | 8 | 135 | 32 | 2562 |
-| last720d | 2024-12-15 | 12 | 153 | 8 | 326 | 59 | 4241 |
+| 30d | 2026-11-06 | 0 | 2 | 5 | 4 | 5 | 0 |
+| last60d | 2026-10-07 | 0 | 13 | 8 | 8 | 6 | 0 |
+| 90d | 2026-09-07 | 0 | 16 | 8 | 12 | 7 | 0 |
+| last180d | 2026-06-09 | 0 | 21 | 8 | 47 | 17 | 0 |
+| 360d | 2025-12-11 | 3 | 58 | 8 | 135 | 32 | 0 |
+| last720d | 2024-12-16 | 12 | 153 | 8 | 326 | 59 | 4241 |
 
 ## Release assets
 
@@ -135,4 +135,4 @@ Install metadata for flow lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:51:51Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:12:42Z._
