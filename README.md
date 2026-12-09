@@ -14,11 +14,11 @@ x install flow
 
 ## Code insight
 
-Total: **120,115** lines of code across **307** files in the top 5 languages.
+Total: **121,022** lines of code across **310** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Zig | 117,048 | 5,225 | 13,197 | 295 |
+| Zig | 117,955 | 5,229 | 13,317 | 298 |
 | Json | 2,148 | 0 | 163 | 4 |
 | Glsl | 433 | 100 | 86 | 1 |
 | Bash | 332 | 6 | 87 | 4 |
@@ -33,27 +33,27 @@ Total: **120,115** lines of code across **307** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.7.2` (2026-02-14)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-09
 - **Assets in release**: 66
 
 ## Popularity
 
-- **Stars**: 2,575 · **Forks**: 135 · **Open issues**: 426 · **Contributors**: 70
+- **Stars**: 2,576 · **Forks**: 135 · **Open issues**: 427 · **Contributors**: 71
 
 ## Totals (cumulative)
 
-- **Releases**: 12 · **Merged PRs**: 181 · **Open PRs**: 9 · **Closed issues**: 366 · **Open issues**: 60 · **Commits**: 5138
+- **Releases**: 12 · **Merged PRs**: 184 · **Open PRs**: 6 · **Closed issues**: 366 · **Open issues**: 61 · **Commits**: 5161
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 1 | 6 | 4 | 4 | 204 |
-| last60d | 2026-10-09 | 0 | 13 | 9 | 8 | 5 | 666 |
-| 90d | 2026-09-09 | 0 | 16 | 9 | 13 | 6 | 986 |
-| last180d | 2026-06-11 | 0 | 20 | 9 | 43 | 16 | 1521 |
-| 360d | 2025-12-13 | 3 | 57 | 9 | 136 | 31 | 2509 |
-| last720d | 2024-12-18 | 12 | 153 | 9 | 323 | 58 | 4240 |
+| 30d | 2026-11-09 | 0 | 4 | 3 | 4 | 4 | 226 |
+| last60d | 2026-10-10 | 0 | 15 | 6 | 7 | 6 | 688 |
+| 90d | 2026-09-10 | 0 | 19 | 6 | 13 | 7 | 1009 |
+| last180d | 2026-06-12 | 0 | 23 | 6 | 43 | 17 | 1544 |
+| 360d | 2025-12-14 | 3 | 60 | 6 | 136 | 32 | 2532 |
+| last720d | 2024-12-19 | 12 | 156 | 6 | 321 | 59 | 4258 |
 
 ## Release assets
 
@@ -135,4 +135,4 @@ Install metadata for flow lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:22:20Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:47:23Z._
