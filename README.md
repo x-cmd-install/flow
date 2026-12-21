@@ -38,22 +38,22 @@ Total: **128,830** lines of code across **321** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,592 · **Forks**: 135 · **Open issues**: 432 · **Contributors**: 71
+- **Stars**: 2,592 · **Forks**: 136 · **Open issues**: 433 · **Contributors**: 71
 
 ## Totals (cumulative)
 
-- **Releases**: 12 · **Merged PRs**: 185 · **Open PRs**: 6 · **Closed issues**: 379 · **Open issues**: 53 · **Commits**: 5279
+- **Releases**: 12 · **Merged PRs**: 185 · **Open PRs**: 6 · **Closed issues**: 379 · **Open issues**: 54 · **Commits**: 5279
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 4 | 1 | 6 | 4 | 226 |
-| last60d | 2026-10-21 | 0 | 14 | 6 | 10 | 8 | 647 |
-| 90d | 2026-09-21 | 0 | 19 | 6 | 14 | 9 | 1099 |
-| last180d | 2026-06-23 | 0 | 23 | 6 | 48 | 16 | 1615 |
-| 360d | 2025-12-25 | 3 | 60 | 6 | 138 | 30 | 2614 |
-| last720d | 2024-12-30 | 10 | 157 | 6 | 322 | 50 | 4355 |
+| 30d | 2026-11-21 | 0 | 4 | 1 | 5 | 5 | 177 |
+| last60d | 2026-10-22 | 0 | 14 | 5 | 10 | 9 | 501 |
+| 90d | 2026-09-22 | 0 | 19 | 6 | 14 | 10 | 1023 |
+| last180d | 2026-06-24 | 0 | 22 | 6 | 48 | 17 | 1562 |
+| 360d | 2025-12-26 | 3 | 60 | 6 | 135 | 31 | 2579 |
+| last720d | 2024-12-31 | 10 | 157 | 6 | 322 | 51 | 4355 |
 
 ## Release assets
 
@@ -135,4 +135,4 @@ Install metadata for flow lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:44:44Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:10:38Z._
