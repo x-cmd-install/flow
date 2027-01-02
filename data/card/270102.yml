@@ -1,0 +1,149 @@
+about:
+  description: "Flow Control: a programmer's text editor"
+  license: MIT
+  homepage: https://flow-control.dev
+  head: 5d995ef
+  archived: false
+  latestVersion: "v0.7.2"
+  latestRelease: "v0.7.2"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T07:06:52Z
+timeline:
+  created: 2024-02-25
+  lastCommit: 2027-01-01
+  lastVersion: 2026-02-14
+  lastRelease: 2026-02-14
+  lastPrerelease: 
+popularity:
+  star: 2608
+  watcher: 13
+  fork: 137
+  release: 12
+  contributor: 72
+  pullRequest: 227
+  issue: 435
+language:
+  Zig: 6025842
+  GLSL: 25902
+  Shell: 16548
+  Dockerfile: 230
+  C: 198
+totalBytes: 6068720
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 0
+    mergedPR: 5
+    openPR: 0
+    closedIssue: 4
+    openIssue: 5
+    commit: 152
+  last60d:
+    since: 2026-11-03
+    release: 0
+    mergedPR: 10
+    openPR: 3
+    closedIssue: 11
+    openIssue: 8
+    commit: 424
+  last90d:
+    since: 2026-10-04
+    release: 0
+    mergedPR: 19
+    openPR: 6
+    closedIssue: 15
+    openIssue: 9
+    commit: 925
+  last180d:
+    since: 2026-07-06
+    release: 0
+    mergedPR: 23
+    openPR: 6
+    closedIssue: 45
+    openIssue: 17
+    commit: 1507
+  last360d:
+    since: 2026-01-07
+    release: 3
+    mergedPR: 61
+    openPR: 6
+    closedIssue: 128
+    openIssue: 28
+    commit: 2576
+  last720d:
+    since: 2025-01-12
+    release: 10
+    mergedPR: 135
+    openPR: 6
+    closedIssue: 298
+    openIssue: 51
+    commit: 4269
+total:
+  release: 12
+  mergedPR: 187
+  openPR: 6
+  closedIssue: 381
+  openIssue: 54
+  commit: 5282
+---
+path: /home/runner/.x-repo/github.com/neurocyte/flow
+collectedAt: 2027-01-02T07:06:56Z
+loc:
+  Zig:
+    code: 125414
+    comments: 5223
+    blanks: 14217
+    files: 310
+  Json:
+    code: 2588
+    comments: 0
+    blanks: 167
+    files: 4
+  Glsl:
+    code: 433
+    comments: 100
+    blanks: 86
+    files: 1
+  Bash:
+    code: 332
+    comments: 6
+    blanks: 87
+    files: 4
+  Sh:
+    code: 134
+    comments: 4
+    blanks: 24
+    files: 3
+  Dockerfile:
+    code: 8
+    comments: 0
+    blanks: 5
+    files: 1
+  CHeader:
+    code: 7
+    comments: 0
+    blanks: 0
+    files: 3
+  Bitbake:
+    code: 5
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 579
+    blanks: 249
+    files: 5
+  Text:
+    code: 0
+    comments: 268
+    blanks: 0
+    files: 2
+total:
+  code: 128987
+  comments: 6180
+  blanks: 14836
+  files: 334
+---
+
+---
